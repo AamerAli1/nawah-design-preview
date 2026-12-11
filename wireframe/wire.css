@@ -1,0 +1,88 @@
+/* Nawah wireframe: structure only, no visual design. */
+:root {
+  --ink: #2b2f33;
+  --mute: #555b61;
+  --line: #c9cdd1;
+  --fill: #eef0f2;
+  --fill-2: #e1e4e7;
+  --note: #8a5a00;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.5; }
+a { color: inherit; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+.banner {
+  background: #fff8e6; border-bottom: 1px solid #f0dca8; color: var(--note);
+  font-size: 13px; padding: 8px 0;
+}
+.banner .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+header.site { border-bottom: 1px solid var(--line); }
+header.site .wrap { display: flex; align-items: center; gap: 24px; min-height: 76px; flex-wrap: wrap; }
+header.site img { height: 40px; width: auto; }
+header.site nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; flex: 1; }
+header.site nav a { text-decoration: none; color: var(--mute); }
+header.site nav a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: underline; }
+.btn {
+  display: inline-block; border: 2px solid var(--ink); padding: 8px 16px;
+  font: inherit; font-size: 14px; font-weight: 600; background: #fff; color: var(--ink);
+  text-decoration: none; cursor: pointer;
+}
+.btn.solid { background: var(--ink); color: #fff; }
+.lang { font-size: 14px; }
+
+section.block { border-bottom: 1px dashed var(--line); padding: 48px 0; }
+.label {
+  display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .02em;
+  background: var(--fill-2); padding: 2px 8px; margin-bottom: 12px;
+}
+.purpose { font-size: 13px; color: var(--note); margin: 0 0 16px; max-width: 70ch; }
+h1 { font-size: 40px; line-height: 1.15; margin: 0 0 16px; max-width: 22ch; }
+h2 { font-size: 26px; margin: 0 0 12px; }
+h3 { font-size: 18px; margin: 0 0 6px; }
+p { margin: 0 0 12px; max-width: 70ch; }
+
+.box {
+  background: var(--fill); border: 1px solid var(--line); padding: 16px;
+  min-height: 80px; font-size: 14px; color: var(--mute);
+}
+.img { background: repeating-linear-gradient(45deg, var(--fill), var(--fill) 10px, var(--fill-2) 10px, var(--fill-2) 20px);
+  border: 1px solid var(--line); min-height: 200px; display: grid; place-items: center; font-size: 13px; color: var(--mute); }
+.ph { background: #fff3cd; padding: 0 4px; border-bottom: 1px dashed var(--note); color: var(--note); }
+
+.cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.cols-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.cols-6 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border: 1px solid var(--line); }
+.steps > div { padding: 16px; border-inline-end: 1px solid var(--line); background: var(--fill); }
+.steps > div:last-child { border-inline-end: 0; }
+.steps b { display: block; margin-bottom: 4px; }
+
+form.enquiry { display: grid; grid-template-columns: repeat(4, 1fr) auto; gap: 12px; align-items: end; margin-top: 24px; }
+form.enquiry label { font-size: 12px; font-weight: 600; display: grid; gap: 4px; }
+form.enquiry input, form.enquiry select { font: inherit; font-size: 14px; padding: 8px; border: 1px solid var(--ink); background: #fff; }
+.thanks { margin-top: 16px; padding: 12px; background: #e8f5ec; border: 1px solid #9fcfad; display: none; }
+.thanks.show { display: block; }
+
+table.rows { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.rows th, table.rows td { border: 1px solid var(--line); padding: 10px; text-align: start; }
+table.rows th { background: var(--fill-2); }
+
+footer.site { background: var(--fill); padding: 40px 0; font-size: 14px; color: var(--mute); }
+footer.site .cols-3 > div { display: grid; gap: 6px; align-content: start; }
+.crumb { font-size: 13px; color: var(--mute); margin-bottom: 12px; }
+
+@media (max-width: 800px) {
+  .cols-2, .cols-3 { grid-template-columns: 1fr; }
+  .cols-6 { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: 1fr; }
+  .steps > div { border-inline-end: 0; border-bottom: 1px solid var(--line); }
+  form.enquiry { grid-template-columns: 1fr; }
+  h1 { font-size: 30px; }
+}
+
+h2.sub { font-size: 18px; margin: 0 0 6px; }
