@@ -1,4 +1,4 @@
-/* Nawah prototype C: menu, enquiry forms (no network requests), one route-drawing moment. */
+/* Nawah prototype C: menu, enquiry forms (no network requests), one supply-chain drawing moment. */
 (function () {
   'use strict';
 
@@ -95,7 +95,7 @@
     });
   });
 
-  /* ---- The one authored moment: the route from manufacturer to shelf draws in ---- */
+  /* ---- The one authored moment: the supply chain draws from manufacturer to patient care ---- */
   var journey = document.querySelector('.journey');
   if (journey && !reduceMotion && !navigator.webdriver && 'IntersectionObserver' in window) {
     var rect = journey.getBoundingClientRect();
